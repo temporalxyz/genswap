@@ -1,0 +1,1 @@
+{"group_id":"concurrent_read_throughput","function_id":"arcswap_load_full","value_str":"4","throughput":{"Elements":400000},"full_id":"concurrent_read_throughput/arcswap_load_full/4","directory_name":"concurrent_read_throughput/arcswap_load_full/4","title":"concurrent_read_throughput/arcswap_load_full/4"}

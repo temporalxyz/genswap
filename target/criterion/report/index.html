@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Index - Criterion.rs</title>
+    <style type="text/css">
+        body {
+            font: 14px Helvetica Neue;
+            text-rendering: optimizelegibility;
+        }
+
+        .body {
+            width: 960px;
+            margin: auto;
+        }
+
+        a:link {
+            color: #1F78B4;
+            text-decoration: none;
+        }
+
+        h2 {
+            font-size: 36px;
+            font-weight: 300;
+        }
+
+        h3 {
+            font-size: 24px;
+            font-weight: 300;
+        }
+
+        #footer {
+            height: 40px;
+            background: #888;
+            color: white;
+            font-size: larger;
+            font-weight: 300;
+        }
+
+        #footer a {
+            color: white;
+            text-decoration: underline;
+        }
+
+        #footer p {
+            text-align: center
+        }
+
+        table {
+            border-collapse: collapse;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid #888;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="body">
+        <h2>Criterion.rs Benchmark Index</h2>
+        See individual benchmark pages below for more details.
+        <ul>
+            <li><a href="../baseline_reads/report/index.html">baseline_reads</a></li>
+            
+            <ul>
+                <li><a href="../baseline_reads/arc_clone/report/index.html">arc_clone</a></li>
+                <li><a href="../baseline_reads/arcswap_load/report/index.html">arcswap_load</a></li>
+                <li><a href="../baseline_reads/arcswap_load_full/report/index.html">arcswap_load_full</a></li>
+                <li><a href="../baseline_reads/atomic_load/report/index.html">atomic_load</a></li>
+                <li><a href="../baseline_reads/cached_reader_hit/report/index.html">cached_reader_hit</a></li>
+                <li><a href="../baseline_reads/cached_reader_miss/report/index.html">cached_reader_miss</a></li>
+                <li><a href="../baseline_reads/cached_reader_miss_with_updates/report/index.html">cached_reader_miss_with_updates</a></li>
+            </ul>
+            <li><a href="../concurrent_read_throughput/report/index.html">concurrent_read_throughput</a></li>
+            
+            <ul>
+                <li>
+                    <table>
+                        <tr>
+                            <th></th>
+                            <th><a href="../concurrent_read_throughput/arcswap_load_full/report/index.html">arcswap_load_full</a></th>
+                            <th><a href="../concurrent_read_throughput/cached_reader/report/index.html">cached_reader</a></th>
+                        </tr>
+                        <tr>
+                            <th><a href="../concurrent_read_throughput/1/report/index.html">1</a></th>
+                            <td><a href="../concurrent_read_throughput/arcswap_load_full/1/report/index.html">concurrent_read_throughput/arcswap_load_full/1</a></td>
+                            <td><a href="../concurrent_read_throughput/cached_reader/1/report/index.html">concurrent_read_throughput/cached_reader/1</a></td>
+                        </tr>
+                        <tr>
+                            <th><a href="../concurrent_read_throughput/2/report/index.html">2</a></th>
+                            <td><a href="../concurrent_read_throughput/arcswap_load_full/2/report/index.html">concurrent_read_throughput/arcswap_load_full/2</a></td>
+                            <td><a href="../concurrent_read_throughput/cached_reader/2/report/index.html">concurrent_read_throughput/cached_reader/2</a></td>
+                        </tr>
+                        <tr>
+                            <th><a href="../concurrent_read_throughput/4/report/index.html">4</a></th>
+                            <td><a href="../concurrent_read_throughput/arcswap_load_full/4/report/index.html">concurrent_read_throughput/arcswap_load_full/4</a></td>
+                            <td><a href="../concurrent_read_throughput/cached_reader/4/report/index.html">concurrent_read_throughput/cached_reader/4</a></td>
+                        </tr>
+                        <tr>
+                            <th><a href="../concurrent_read_throughput/8/report/index.html">8</a></th>
+                            <td><a href="../concurrent_read_throughput/arcswap_load_full/8/report/index.html">concurrent_read_throughput/arcswap_load_full/8</a></td>
+                            <td><a href="../concurrent_read_throughput/cached_reader/8/report/index.html">concurrent_read_throughput/cached_reader/8</a></td>
+                        </tr>
+                    </table>
+                </li>
+            </ul>
+            <li>data_size_impact</li>
+            
+            <ul>
+                <li>
+                    <table>
+                        <tr>
+                            <th></th>
+                            <th>arcswap_load_full</th>
+                            <th>cached_reader_hit</th>
+                        </tr>
+                        <tr>
+                            <th>8</th>
+                            <td><a href="../data_size_impact/arcswap_load_full/8/report/index.html">data_size_impact/arcswap_load_full/8</a></td>
+                            <td><a href="../data_size_impact/cached_reader_hit/8/report/index.html">data_size_impact/cached_reader_hit/8</a></td>
+                        </tr>
+                        <tr>
+                            <th>64</th>
+                            <td><a href="../data_size_impact/arcswap_load_full/64/report/index.html">data_size_impact/arcswap_load_full/64</a></td>
+                            <td><a href="../data_size_impact/cached_reader_hit/64/report/index.html">data_size_impact/cached_reader_hit/64</a></td>
+                        </tr>
+                        <tr>
+                            <th>1024</th>
+                            <td><a href="../data_size_impact/arcswap_load_full/1024/report/index.html">data_size_impact/arcswap_load_full/1024</a></td>
+                        </tr>
+                    </table>
+                </li>
+            </ul>
+            <li><a href="../mixed_read_write/report/index.html">mixed_read_write</a></li>
+            
+            <ul>
+                <li>
+                    <table>
+                        <tr>
+                            <th></th>
+                            <th><a href="../mixed_read_write/arcswap_load_full/report/index.html">arcswap_load_full</a></th>
+                            <th><a href="../mixed_read_write/cached_reader/report/index.html">cached_reader</a></th>
+                        </tr>
+                        <tr>
+                            <th><a href="../mixed_read_write/1/report/index.html">1</a></th>
+                            <td><a href="../mixed_read_write/arcswap_load_full/1/report/index.html">mixed_read_write/arcswap_load_full/1</a></td>
+                            <td><a href="../mixed_read_write/cached_reader/1/report/index.html">mixed_read_write/cached_reader/1</a></td>
+                        </tr>
+                        <tr>
+                            <th><a href="../mixed_read_write/2/report/index.html">2</a></th>
+                            <td><a href="../mixed_read_write/arcswap_load_full/2/report/index.html">mixed_read_write/arcswap_load_full/2</a></td>
+                            <td><a href="../mixed_read_write/cached_reader/2/report/index.html">mixed_read_write/cached_reader/2</a></td>
+                        </tr>
+                        <tr>
+                            <th><a href="../mixed_read_write/4/report/index.html">4</a></th>
+                            <td><a href="../mixed_read_write/arcswap_load_full/4/report/index.html">mixed_read_write/arcswap_load_full/4</a></td>
+                            <td><a href="../mixed_read_write/cached_reader/4/report/index.html">mixed_read_write/cached_reader/4</a></td>
+                        </tr>
+                        <tr>
+                            <th><a href="../mixed_read_write/8/report/index.html">8</a></th>
+                            <td><a href="../mixed_read_write/arcswap_load_full/8/report/index.html">mixed_read_write/arcswap_load_full/8</a></td>
+                            <td><a href="../mixed_read_write/cached_reader/8/report/index.html">mixed_read_write/cached_reader/8</a></td>
+                        </tr>
+                    </table>
+                </li>
+            </ul>
+            <li><a href="../rcu_contention/report/index.html">rcu_contention</a></li>
+            
+            <ul>
+                <li>
+                    <table>
+                        <tr>
+                            <th></th>
+                            <th><a href="../rcu_contention/arcswap_rcu/report/index.html">arcswap_rcu</a></th>
+                            <th><a href="../rcu_contention/generational_swap_rcu/report/index.html">generational_swap_rcu</a></th>
+                        </tr>
+                        <tr>
+                            <th><a href="../rcu_contention/1/report/index.html">1</a></th>
+                            <td><a href="../rcu_contention/arcswap_rcu/1/report/index.html">rcu_contention/arcswap_rcu/1</a></td>
+                            <td><a href="../rcu_contention/generational_swap_rcu/1/report/index.html">rcu_contention/generational_swap_rcu/1</a></td>
+                        </tr>
+                        <tr>
+                            <th><a href="../rcu_contention/2/report/index.html">2</a></th>
+                            <td><a href="../rcu_contention/arcswap_rcu/2/report/index.html">rcu_contention/arcswap_rcu/2</a></td>
+                            <td><a href="../rcu_contention/generational_swap_rcu/2/report/index.html">rcu_contention/generational_swap_rcu/2</a></td>
+                        </tr>
+                        <tr>
+                            <th><a href="../rcu_contention/4/report/index.html">4</a></th>
+                            <td><a href="../rcu_contention/arcswap_rcu/4/report/index.html">rcu_contention/arcswap_rcu/4</a></td>
+                            <td><a href="../rcu_contention/generational_swap_rcu/4/report/index.html">rcu_contention/generational_swap_rcu/4</a></td>
+                        </tr>
+                        <tr>
+                            <th><a href="../rcu_contention/8/report/index.html">8</a></th>
+                            <td><a href="../rcu_contention/arcswap_rcu/8/report/index.html">rcu_contention/arcswap_rcu/8</a></td>
+                            <td><a href="../rcu_contention/generational_swap_rcu/8/report/index.html">rcu_contention/generational_swap_rcu/8</a></td>
+                        </tr>
+                    </table>
+                </li>
+            </ul>
+            <li><a href="../update_contention/report/index.html">update_contention</a></li>
+            
+            <ul>
+                <li>
+                    <table>
+                        <tr>
+                            <th></th>
+                            <th><a href="../update_contention/arcswap_update/report/index.html">arcswap_update</a></th>
+                            <th><a href="../update_contention/generational_swap_update/report/index.html">generational_swap_update</a></th>
+                        </tr>
+                        <tr>
+                            <th><a href="../update_contention/1/report/index.html">1</a></th>
+                            <td><a href="../update_contention/arcswap_update/1/report/index.html">update_contention/arcswap_update/1</a></td>
+                            <td><a href="../update_contention/generational_swap_update/1/report/index.html">update_contention/generational_swap_update/1</a></td>
+                        </tr>
+                        <tr>
+                            <th><a href="../update_contention/2/report/index.html">2</a></th>
+                            <td><a href="../update_contention/arcswap_update/2/report/index.html">update_contention/arcswap_update/2</a></td>
+                            <td><a href="../update_contention/generational_swap_update/2/report/index.html">update_contention/generational_swap_update/2</a></td>
+                        </tr>
+                        <tr>
+                            <th><a href="../update_contention/4/report/index.html">4</a></th>
+                            <td><a href="../update_contention/arcswap_update/4/report/index.html">update_contention/arcswap_update/4</a></td>
+                            <td><a href="../update_contention/generational_swap_update/4/report/index.html">update_contention/generational_swap_update/4</a></td>
+                        </tr>
+                    </table>
+                </li>
+            </ul>
+            <li><a href="../update_frequency/report/index.html">update_frequency</a></li>
+            
+            <ul>
+                <li>
+                    <table>
+                        <tr>
+                            <th></th>
+                            <th><a href="../update_frequency/arcswap_load_full/report/index.html">arcswap_load_full</a></th>
+                            <th><a href="../update_frequency/cached_reader/report/index.html">cached_reader</a></th>
+                        </tr>
+                        <tr>
+                            <th><a href="../update_frequency/1/report/index.html">1</a></th>
+                            <td><a href="../update_frequency/arcswap_load_full/1/report/index.html">update_frequency/arcswap_load_full/1</a></td>
+                            <td><a href="../update_frequency/cached_reader/1/report/index.html">update_frequency/cached_reader/1</a></td>
+                        </tr>
+                        <tr>
+                            <th><a href="../update_frequency/10/report/index.html">10</a></th>
+                            <td><a href="../update_frequency/arcswap_load_full/10/report/index.html">update_frequency/arcswap_load_full/10</a></td>
+                            <td><a href="../update_frequency/cached_reader/10/report/index.html">update_frequency/cached_reader/10</a></td>
+                        </tr>
+                        <tr>
+                            <th><a href="../update_frequency/100/report/index.html">100</a></th>
+                            <td><a href="../update_frequency/arcswap_load_full/100/report/index.html">update_frequency/arcswap_load_full/100</a></td>
+                            <td><a href="../update_frequency/cached_reader/100/report/index.html">update_frequency/cached_reader/100</a></td>
+                        </tr>
+                        <tr>
+                            <th><a href="../update_frequency/1000/report/index.html">1000</a></th>
+                            <td><a href="../update_frequency/arcswap_load_full/1000/report/index.html">update_frequency/arcswap_load_full/1000</a></td>
+                            <td><a href="../update_frequency/cached_reader/1000/report/index.html">update_frequency/cached_reader/1000</a></td>
+                        </tr>
+                        <tr>
+                            <th><a href="../update_frequency/10000/report/index.html">10000</a></th>
+                            <td><a href="../update_frequency/arcswap_load_full/10000/report/index.html">update_frequency/arcswap_load_full/10000</a></td>
+                            <td><a href="../update_frequency/cached_reader/10000/report/index.html">update_frequency/cached_reader/10000</a></td>
+                        </tr>
+                    </table>
+                </li>
+            </ul>
+        </ul>
+    </div>
+    <div id="footer">
+        <p>This report was generated by
+            <a href="https://github.com/bheisler/criterion.rs">Criterion.rs</a>, a statistics-driven benchmarking
+            library in Rust.</p>
+    </div>
+</body>
+</html>

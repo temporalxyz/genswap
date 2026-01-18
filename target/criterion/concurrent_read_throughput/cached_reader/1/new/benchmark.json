@@ -1,0 +1,1 @@
+{"group_id":"concurrent_read_throughput","function_id":"cached_reader","value_str":"1","throughput":{"Elements":100000},"full_id":"concurrent_read_throughput/cached_reader/1","directory_name":"concurrent_read_throughput/cached_reader/1","title":"concurrent_read_throughput/cached_reader/1"}
